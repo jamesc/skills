@@ -95,7 +95,7 @@ Without an explicit `model` every agent inherits this skill's Opus. The chain in
 - **Handle Claude review bot findings**: its reviews are always `COMMENTED` (non-blocking), but the findings are the primary signal — see **Handling Claude Review Bot Findings** below. Only a 🛑 **Blocker** thread holds the merge; plainly-correct Suggestions and Nits are fixed in the PR's one cleanup push, and after that they are replied to and resolved without a push.
 - Once all checks pass and no unresolved 🛑 Blocker threads remain, merge:
   ```bash
-  gh pr merge <PR> --squash --admin
+  gh pr merge <PR> --squash
   ```
 - After merge, clean up the agent's worktree to reclaim disk space:
   ```bash
