@@ -28,6 +28,10 @@ Parse arguments:
 1. `list_issues` with `state: backlog` (limit 100+, page through), fields `id,title,priority,estimate,labels,status,parentId`.
 2. Keep issues labelled `agent-ready`. Drop anything labelled `blocked`, `needs-spec` or `deferred`, and drop `Epic`s.
 3. Order: S before M before L, Bugs and small Improvements first, then by priority.
+4. **Sweep the triage bot's GitHub issues too.** beamtalk-uat's triage files only product bugs in Linear. Failures in UAT's own test code (`harness`) and infra failures that still fail after a re-run (`[owner]`) open GitHub issues in `jamesc/beamtalk-uat`, and `downstream` failures open them in the package's repo (ADR 0154 § 11). Nothing else picks these up, so list them at the start and at every check-in: `gh api "repos/jamesc/beamtalk-uat/issues?state=open&labels=uat-triage&per_page=100"`, and the same for each in-scope package repo. For each one:
+   - **Stale:** a one-off blip that hasn't failed again in later runs of the same job (network, runner, timeout). Close it with a comment naming the later green run.
+   - **Real:** start a session for it like a Linear issue: that repo, the issue number and body in the prompt, `Fixes #N` in the PR. Follow beamtalk-uat CLAUDE.md rule 2: no widened timeouts, retries or relaxed tests. Infra failures that need a person (secrets, runner capacity) go to the user instead.
+   - Leave the pinned `uat-status` issue alone.
 
 ### Epic mode
 
@@ -95,6 +99,7 @@ Keep the child prompt plain: when a child can't proceed (merge refused, check st
 - **Idle, PR fully green, not merged**: message it to merge. If it reports its merge was refused by a permission check, tell the user which PR is green and waiting, and let them merge it or say how to proceed. Then have the child mark the issue Done.
 - **Idle > 30 min, CI still running**: leave it. CI queues under 6+ parallel PRs.
 - **Red check**: let the child handle it. Step in only if it's stuck.
+- Sweep the triage bot's GitHub issues (§1, Backlog mode, item 4) and queue any new ones.
 - Reschedule the next `send_later`.
 
 ## 4. Known failure modes and fixes
