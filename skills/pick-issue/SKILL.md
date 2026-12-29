@@ -97,7 +97,7 @@ grep -r "relevant_module" runtime/apps/ --include="*.erl" | head -10
 ```
 
 Review the hits, note the exact syntax used, then implement consistently.
-If no examples exist, read `docs/beamtalk-language-features.md` first.
+If no examples exist, read the page of the language guide on it first (`docs/guide-*.md`, index: `docs/beamtalk-language-features.md`).
 
 Skip only for pure Rust changes with no Beamtalk syntax involved.
 

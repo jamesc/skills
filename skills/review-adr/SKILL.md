@@ -78,7 +78,7 @@ For each code example in the ADR:
    - Is the behavior described accurate?
 
 2. **"Proposed" examples** — Verify they're syntactically valid and consistent:
-   - Does the proposed Beamtalk syntax match `docs/beamtalk-language-features.md`?
+   - Does the proposed Beamtalk syntax match the language guide, `docs/guide-*.md` (index: `docs/beamtalk-language-features.md`)?
    - Does the proposed Erlang code use correct syntax?
    - Are Core Erlang examples valid Core Erlang?
    - Do REPL session examples use correct REPL syntax (`:load` not `@load`)?
