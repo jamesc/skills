@@ -35,7 +35,7 @@ Research a problem, explore trade-offs, and draft an **Architecture Decision Rec
    
    **c. Design docs and principles:**
    - `docs/beamtalk-principles.md` — Does this align with core philosophy?
-   - `docs/beamtalk-language-features.md` — Does this affect language semantics?
+   - `docs/guide-*.md` (index: `docs/beamtalk-language-features.md`) — Does this affect language semantics?
    - `docs/beamtalk-syntax-rationale.md` — Are there prior rejected alternatives?
    - `docs/development/architecture-principles.md` — Architectural constraints?
    - `docs/beamtalk-ddd-model.md` — DDD implications?

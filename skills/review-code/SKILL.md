@@ -143,7 +143,7 @@ Zoom out from the diff. Think about how these changes interact with the rest of 
     - Module naming in codegen matches what runtime resolves
 
 13. **Documentation cross-reference**: Check if changes require updates to:
-    - `docs/beamtalk-language-features.md` — language syntax changes
+    - `docs/guide-*.md` (index: `docs/beamtalk-language-features.md`) — language syntax changes
     - `docs/beamtalk-architecture.md` — system design changes
     - `docs/beamtalk-ddd-model.md` — domain model changes
     - `examples/*.bt` — new features need examples

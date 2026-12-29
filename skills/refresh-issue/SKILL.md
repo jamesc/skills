@@ -47,7 +47,7 @@ Check relevant documentation files to ensure the issue aligns with current specs
 
 | Area | Documentation to Check |
 |------|------------------------|
-| Language features | `docs/beamtalk-language-features.md`, `docs/beamtalk-syntax-rationale.md` |
+| Language features | `docs/guide-*.md` (index: `docs/beamtalk-language-features.md`), `docs/beamtalk-syntax-rationale.md` |
 | Architecture | `docs/beamtalk-architecture.md` |
 | BEAM interop | `docs/beamtalk-beam-interop.md` |
 | Design principles | `docs/beamtalk-principles.md` |
@@ -209,7 +209,7 @@ Comment:
 **Status**: Already implemented
 
 **Documentation Review**:
-- Feature matches spec in docs/beamtalk-language-features.md
+- Feature matches spec in docs/guide-*.md
 
 **Code Review**:
 - Implementation exists in crates/beamtalk-core/src/source_analysis/lexer.rs:145-203
@@ -237,7 +237,7 @@ Comment:
 **Status**: Still open, description updated
 
 **Documentation Review**:
-- docs/beamtalk-language-features.md was updated to include new block syntax
+- docs/guide-blocks-and-control-flow.md was updated to include new block syntax
 - Issue description references old syntax style
 
 **Code Review**:
