@@ -231,5 +231,4 @@ Before marking the epic complete, verify:
 - [ ] No bare tuple errors in Erlang code
 - [ ] License headers on all new files
 - [ ] DDD naming conventions followed
-- [ ] Module-level doc comments include bounded context
 - [ ] No new clippy warnings
