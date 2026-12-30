@@ -53,7 +53,6 @@ Perform a **whole-repo analysis** to identify refactoring opportunities that imp
 
    **a. DDD Alignment** (reference: `docs/beamtalk-ddd-model.md`)
    - Modules using generic names instead of domain terms
-   - Missing bounded context annotations (`//! **DDD Context:**`)
    - Domain concepts in code that aren't in the DDD model doc
    - Cross-context dependencies (e.g., codegen importing runtime internals)
 

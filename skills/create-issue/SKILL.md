@@ -37,7 +37,7 @@ Every issue **must** have:
 | `Research` | Research projects, code spikes |
 | `Samples` | Code, examples, things to help devs get started |
 
-**Note:** Create an `Epic` whenever work spans more than one issue (see "Breaking Work Into Multiple Issues" below) — a single self-contained issue needs none. Epic titles should use the `Epic:` prefix (e.g., "Epic: Feature Name"). See AGENTS.md "Epics" section for full guidelines.
+**Note:** Create an `Epic` whenever work spans more than one issue (see "Breaking Work Into Multiple Issues" below) — a single self-contained issue needs none. Epic titles should use the `Epic:` prefix (e.g., "Epic: Feature Name"). See `docs/development/issues.md` § Epics for full guidelines.
 
 ## Item Area Labels
 
